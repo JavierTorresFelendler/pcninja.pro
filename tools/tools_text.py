@@ -7,7 +7,7 @@ NAME = {"wintool": "WinTool by PcNinja", "upgrade": "Windows Upgrade Tool", "v2"
         "v1": "WinUpdate Tool V1", "office": "Smart Office Installer"}
 SHORT = {"wintool": "WinTool", "upgrade": "Windows Upgrade Tool", "v2": "WinUpdate Tool V2",
          "v1": "WinUpdate Tool V1", "office": "Smart Office Installer"}
-VER = {"wintool": "v1.0.2", "upgrade": "v1.3.0", "v2": "v2.2.8", "v1": "v1.1.2", "office": "v3.3.15"}
+VER = {"wintool": "v1.0.3", "upgrade": "v1.3.0", "v2": "v2.2.8", "v1": "v1.1.2", "office": "v3.3.15"}
 CMD = {"wintool": ".\\WinTool-by-PcNinja.exe", "upgrade": "Get-Help WinUpgradeTool", "v2": "Get-Help WinUpdateTool",
        "v1": "Get-Help WinUpdateTool -V1", "office": "Get-Help SmartOfficeInstaller"}
 STEP = {"wintool": None, "upgrade": 4, "v2": 3, "v1": 2, "office": 1}
